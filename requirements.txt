@@ -1,0 +1,17 @@
+# OpenClaw 记忆系统 v2.0 "银月" - Python 依赖
+# 
+# 安装命令：pip install -r requirements.txt
+#
+# 创建时间：2026-04-19
+# 版本：v2.0.0
+
+# 核心依赖
+requests>=2.28.0  # HTTP 请求（飞书 API）
+python-dotenv>=0.20.0  # 环境变量管理
+
+# 测试依赖
+pytest>=7.0.0  # 测试框架
+coverage>=6.0  # 测试覆盖率
+
+# 可选依赖
+# PyYAML>=6.0  # YAML 配置解析（如使用 config.yaml）
